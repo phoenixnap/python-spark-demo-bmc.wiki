@@ -1,10 +1,10 @@
 The purpose of this wiki is to show you how to easily deploy a Spark cluster on [Bare Metal Cloud](https://phoenixnap.com/bare-metal-cloud) (BMC) servers. With minimal configurations, this script will automatically deploy three BMC servers and install Apache Spark.
 ## Sections
 
-- [Authentication]()
-- [Configuration]()
-- [Deploying Spark on BMC]()
-- [API resources]()
+- [Authentication](https://github.com/phoenixnap/python-spark-demo-bmc/wiki/Authentication)
+- [Configuration](https://github.com/phoenixnap/python-spark-demo-bmc/wiki/Configuration)
+- [Deploy Spark on BMC](https://github.com/phoenixnap/python-spark-demo-bmc/wiki/Deploy-Spark-on-BMC)
+- [API resources](https://github.com/phoenixnap/python-spark-demo-bmc/wiki/API-resources)
 
 ## Helpful resources
 
